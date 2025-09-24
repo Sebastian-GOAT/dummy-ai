@@ -1,0 +1,32 @@
+{
+  "name": "@sebastian-goat/dummy-ai",
+  "version": "0.0.1",
+  "description": "Type-safe AI-generated dummy JSON data.",
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "json",
+    "ai",
+    "data"
+  ],
+  "author": "sebastian-goat",
+  "license": "ISC",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "README.md",
+    "LICENCE",
+    "dist"
+  ],
+  "devDependencies": {
+    "ts-essentials": "^10.1.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
