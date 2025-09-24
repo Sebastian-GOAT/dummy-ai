@@ -1,6 +1,6 @@
 {
   "name": "@sebastian-goat/dummy-ai",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Type-safe AI-generated dummy JSON data.",
   "scripts": {
     "build": "tsup",
